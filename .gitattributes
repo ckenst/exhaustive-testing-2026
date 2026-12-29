@@ -1,0 +1,2 @@
+# Keep Unix line endings everywhere, so the Makefile works under WSL on Windows.
+* text=auto eol=lf
