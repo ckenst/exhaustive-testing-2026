@@ -4,10 +4,12 @@ Complete testing is still impossible. But "we can't test all of that" is a claim
 
 These two small C programs revisit classic examples from software testing and time them on your machine.
 
-| Program | Classic example | Then | On a 2-core cloud machine, Dec 2026 |
+| Program | Classic example | Then | On a 2-CPU cloud virtual machine, Dec 2026 |
 |---|---|---|---|
-| `sqrt32` | Doug Hoffman's 32-bit square root: 4,294,967,296 inputs | About 6 minutes on a MasPar with up to 65,536 processors | 24 seconds (measured) |
-| `myers` | Glen Myers' loop: about 119 trillion paths | About a billion years at one test every five minutes | About 1.7 days (projected) |
+| `sqrt32` | Doug Hoffman's 32-bit square root test: 4,294,967,296 inputs | About 6 minutes on a MasPar; Hoffman reports 65,536 processors | 24 seconds (measured) |
+| `myers` | Glen Myers' loop: about 119 trillion paths | About a billion years at one test every five minutes | About 1.7 days (projected, reusing shared prefixes) |
+
+The last column comes from [this run](results/2026-12-29-cloud-vm.txt). Times vary from machine to machine, so [compare the other runs](results/README.md) too.
 
 ## Run it
 
@@ -29,8 +31,10 @@ No compiler? Open the repository in a GitHub Codespace and run the same command,
 
 ## What this doesn't show
 
-- **It isn't Hoffman's code.** His square root was microcode on a parallel supercomputer. The input space is the same, but the comparison is illustrative.
+- **It isn't the code Hoffman tested.** He was QA manager at the company that made the parallel supercomputer, and the square root he tested was part of its microcode. The input space is the same, but the comparison is illustrative.
+- **The processor count is Hoffman's.** His article says 65,536, but a survey of supercomputers from the period lists MasPar's [MP-1](https://www.netlib.org/utk/papers/advanced-computers/mp-1.html) and [MP-2](https://www.netlib.org/utk/papers/advanced-computers/mp-2.html) with 16,384 at most.
 - **The 64-bit and 20-times-round figures are projections.** Neither was run in full.
+- **`myers` reuses shared prefixes.** It extends each path from a shorter one it has already followed. Starting each path from scratch would require about 19.75 times as many trips round the loop at depth 20.
 - **Every path isn't every test.** `myers` follows each path from one starting value. Other values could behave differently.
 - **These are easy cases.** The inputs are small, each test takes nanoseconds and there is an independent way to check every answer. Most software has none of those advantages.
 
