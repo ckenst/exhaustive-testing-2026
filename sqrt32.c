@@ -1,7 +1,7 @@
 /* Test a 32-bit integer square root with every possible input: 4,294,967,296 of them.
  *
  * Inspired by Doug Hoffman's MasPar test ("Exhausting Your Test Options", STQE, July/Aug 2003).
- * This is NOT his code: his function was microcode on a massively parallel machine. */
+ * This is NOT the code he tested: that was microcode on a massively parallel machine. */
 #include <math.h>
 #include "common.h"
 
