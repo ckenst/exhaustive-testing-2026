@@ -1,0 +1,22 @@
+Apple Silicon Mac running macOS with 12 logical CPUs, December 30, 2026 UTC.
+Built with Apple clang 21.0.0 at commit c660906. Ran THREADS=12 make run.
+
+cc -O2 -std=gnu11 -Wall -Wextra -pthread sqrt32.c -o sqrt32 -lm
+cc -O2 -std=gnu11 -Wall -Wextra -pthread myers.c -o myers
+./sqrt32
+Threads:              12
+Inputs tested:        4294967296 of 4294967296
+Failures:             0
+Time (measured):      5.2 seconds
+64-bit (projected):   702.7 years
+
+./myers
+Threads:                      12
+Times round the loop:         up to 14
+Paths checked:                7629394530 of 7629394530 expected
+Failures:                     0
+Time (measured):              1.1 seconds
+All 119209289550780 paths:
+  at one test per 5 minutes:  1.133e+09 years
+  at one test per second:     3.778e+06 years
+  on this machine (projected): 4.6 hours

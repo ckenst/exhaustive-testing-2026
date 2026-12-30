@@ -11,6 +11,7 @@ Every run below tested all 4,294,967,296 inputs and all 7,629,394,530 paths up t
 | GitHub Actions, macOS | 3 | 31.6 seconds | 5.9 seconds | 25.6 hours | [Dec 30](2026-12-30-github-actions.txt) |
 | Apple Silicon Mac | 2 | 18.1 seconds | 3.3 seconds | 14.3 hours | [Dec 30, run 1](2026-12-30-apple-silicon-mac.txt) |
 | Apple Silicon Mac | 2 | 18.2 seconds | 3.2 seconds | 13.9 hours | [Dec 30, run 2](2026-12-30-apple-silicon-mac.txt) |
+| Apple Silicon Mac | 12 | 5.2 seconds | 1.1 seconds | 4.6 hours | [Dec 30](2026-12-30-apple-silicon-mac-12-threads.txt) |
 | Windows 11 PC, AMD Ryzen 7 7730U | 16 | 8.9 seconds | 3.2 seconds | 13.7 hours | [Dec 30](2026-12-30-windows-pc.txt) |
 
 Dates are in UTC.
