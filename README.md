@@ -9,7 +9,7 @@ These two small C programs revisit classic examples from software testing and ti
 | `sqrt32` | Doug Hoffman's 32-bit square root test: 4,294,967,296 inputs | About 6 minutes on a MasPar; Hoffman reports 65,536 processors | 24 seconds (measured) |
 | `myers` | Glen Myers' loop: about 119 trillion paths | About a billion years at one test every five minutes | About 1.7 days (projected) |
 
-The last column comes from [this run](results/2026-12-29-cloud-vm.txt).
+The last column comes from [this run](results/2026-12-29-cloud-vm.txt). Times vary from machine to machine, so [compare the other runs](results/README.md) too.
 
 ## Run it
 

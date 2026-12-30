@@ -1,0 +1,22 @@
+A Windows 11 PC with an AMD Ryzen 7 7730U (8 cores, 16 threads), December 30,
+2026, 02:44 UTC. Built with Microsoft C/C++ 19.51 (cl /O2), not make. That
+compiler has no pthreads, so a small stand-in for pthread.h and unistd.h was
+used. It isn't in this repository. The programs themselves were not changed.
+
+Output, unedited:
+
+Threads:              16
+Inputs tested:        4294967296 of 4294967296
+Failures:             0
+Time (measured):      8.9 seconds
+64-bit (projected):   1205 years
+
+Threads:                      16
+Times round the loop:         up to 14
+Paths checked:                7629394530 of 7629394530 expected
+Failures:                     0
+Time (measured):              3.2 seconds
+All 119209289550780 paths:
+  at one test per 5 minutes:  1.133e+09 years
+  at one test per second:     3.778e+06 years
+  on this machine (projected): 13.7 hours

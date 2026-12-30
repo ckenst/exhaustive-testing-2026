@@ -1,0 +1,44 @@
+GitHub Actions run on December 29, 2026, 23:22 UTC, commit 8781e16:
+https://github.com/ckenst/exhaustive-testing-2026/actions/runs/52636004558
+
+Output of make run on each machine, with GitHub's timestamps removed.
+
+=== ubuntu-latest (ubuntu-26.04)
+
+./sqrt32
+Threads:              4
+Inputs tested:        4294967296 of 4294967296
+Failures:             0
+Time (measured):      29.4 seconds
+64-bit (projected):   3996 years
+
+./myers
+Threads:                      4
+Times round the loop:         up to 14
+Paths checked:                7629394530 of 7629394530 expected
+Failures:                     0
+Time (measured):              10.2 seconds
+All 119209289550780 paths:
+  at one test per 5 minutes:  1.133e+09 years
+  at one test per second:     3.778e+06 years
+  on this machine (projected): 44.4 hours
+
+=== macos-latest (macos-26-arm64)
+
+./sqrt32
+Threads:              3
+Inputs tested:        4294967296 of 4294967296
+Failures:             0
+Time (measured):      28.6 seconds
+64-bit (projected):   3891 years
+
+./myers
+Threads:                      3
+Times round the loop:         up to 14
+Paths checked:                7629394530 of 7629394530 expected
+Failures:                     0
+Time (measured):              6.5 seconds
+All 119209289550780 paths:
+  at one test per 5 minutes:  1.133e+09 years
+  at one test per second:     3.778e+06 years
+  on this machine (projected): 28.3 hours
